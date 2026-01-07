@@ -1,0 +1,739 @@
+/* ==========================
+   General Styles
+========================== */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f8f8;
+  color: #333;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+h1, h2, h3 {
+  color: #222;
+  margin: 0.5rem 0;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* ==========================
+   Navbar Styles
+========================== */
+.navbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 1rem;
+  background-color: #4a148c;
+}
+
+.navbar button {
+  padding: 0.5rem 1rem;
+  background-color: #6a1b9a;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out; /* Smooth transition */
+  font-weight: 500;
+  text-transform: uppercase; /* Uppercase text */
+}
+
+.navbar button:hover {
+  background-color: #ffcc00; /* Hover background color */
+  color: #4a148c; /* Hover text color */
+}
+
+/* ==========================
+   Pages Container
+========================== */
+.container {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+/* ==========================
+   Home Page
+========================== */
+.home-hero {
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.home-hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.home-hero p {
+  font-size: 1.2rem;
+  color: #555;
+}
+
+/* ==========================
+   About Page
+========================== */
+.about-content {
+  padding: 2rem;
+}
+
+.about-content p {
+  margin-bottom: 1rem;
+  color: #555;
+}
+
+/* ==========================
+   Contact Page
+========================== */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 0.6rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  width: 100%;
+}
+
+.contact-form button {
+  padding: 0.8rem 1.2rem;
+  background-color: #4a148c;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background-color: #6a1b9a;
+}
+
+
+/* ==========================
+   Responsive
+========================== */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .navbar button {
+    width: 100%;
+    padding: 1rem;
+    text-align: center;
+  }
+
+  .home-hero h1 {
+    font-size: 2rem;
+  }
+
+  .home-hero p {
+    font-size: 1rem;
+  }
+}
+
+/* ==========================
+   Marquee
+========================== */
+.marquee-container {
+  width: 100%;
+  overflow: hidden;
+  background-color: #4a148c;
+  color: white;
+  font-weight: bold;
+  padding: 0.5rem 0;
+}
+
+.marquee-text {
+  display: inline-block;
+  white-space: nowrap;
+  padding-left: 100%; /* start off screen */
+  animation: marquee 15s linear infinite;
+  font-size: 1.5rem;  /* Ensure marquee text is large enough to read */
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+/* ==========================
+   Contact Page Styles
+========================== */
+.contact-page {
+  margin: 2rem auto;
+  max-width: 1000px;
+  padding: 1rem;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Contact Hero Section */
+.contact-hero {
+  background-color: #4a148c;
+  color: white;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.contact-hero-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.contact-hero-content p {
+  font-size: 1.2rem;
+}
+
+/* Contact Form Section */
+.contact-form-section {
+  padding: 2rem;
+  background-color: #f8f8f8;
+}
+
+.contact-form-container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.contact-form label {
+  font-size: 1rem;
+  font-weight: 500;
+  display: block;
+  margin: 0.5rem 0;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.8rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.contact-form button {
+  padding: 0.8rem 1.2rem;
+  background-color: #4a148c;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background-color: #6a1b9a;
+}
+
+.submitted-message {
+  font-size: 1.2rem;
+  color: #4a148c;
+  text-align: center;
+  padding: 2rem;
+}
+
+/* ==========================
+   Submitted Message Styling
+========================== */
+.submitted-message {
+  font-size: 1.2rem;
+  color: #4a148c;
+  text-align: center;
+  padding: 2rem;
+}
+
+/* ========================== 
+   Footer Styles
+========================== */
+.footer {
+  background-color: #4a148c;
+  color: white;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.footer-container {
+  max-width: 1200px; /* Maximum width of the container */
+  margin: 0 auto; /* Center align the content */
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Two columns */
+  gap: 2rem;
+}
+
+.footer-left {
+  text-align: left;
+}
+
+.footer-right {
+  text-align: left;
+}
+
+.footer h3 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.footer p {
+  font-size: 1.2rem;
+  color: #ffcc00;
+}
+
+/* ==========================
+   Meet the Team Section
+========================== */
+.meet-the-team {
+  background-color: #f8f8f8;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.meet-the-team h2 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+.team-members {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.team-member {
+  background-color: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 250px;
+}
+
+.team-member img {
+  width: 100%;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+}
+
+.team-member h4 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.team-member p {
+  color: #555;
+  font-size: 1rem;
+}
+
+/* ==========================
+   Responsive Design for Mobile
+========================== */
+@media (max-width: 768px) {
+  .about-hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .about-hero-content p {
+    font-size: 1.2rem;
+  }
+
+  .about-content h2 {
+    font-size: 2rem;
+  }
+
+  .team-members {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .team-member {
+    width: 80%;
+    margin-bottom: 2rem;
+  }
+}
+/* ==========================
+   Programs Page Styles
+========================== */
+.programs-page {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+}
+
+/* Programs Hero Section */
+.programs-hero {
+  background-color: #4a148c;
+  color: white;
+  padding: 4rem 1rem;
+  text-align: center;
+}
+
+.programs-hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.programs-hero-content p {
+  font-size: 1.5rem;
+}
+
+/* Programs List Section */
+.programs-list {
+  padding: 3rem 1rem;
+  background-color: #fff;
+}
+
+.programs h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+.programs {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.program {
+  background-color: #f8f8f8;
+  padding: 2rem;
+  width: 250px;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.program h3 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.program p {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+/* ==========================
+   Services Section Styles
+========================== */
+.services {
+  padding: 3rem 1rem;
+  background-color: #f8f8f8;
+}
+
+.services h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+.service-list {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.service {
+  background-color: #fff;
+  padding: 2rem;
+  width: 250px;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.service h3 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.service p {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+/* ==========================
+   Responsive Design for Programs and Services
+========================== */
+@media (max-width: 768px) {
+  .programs-hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .programs-hero-content p {
+    font-size: 1.2rem;
+  }
+
+  .programs h2 {
+    font-size: 2rem;
+  }
+
+  .programs {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .program, .service {
+    width: 90%;
+    margin-bottom: 2rem;
+  }
+}
+
+/* ==========================
+   Home Page Styles
+========================== */
+
+.home-page {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+}
+
+/* Home Hero Section */
+.home-hero {
+  background-color: #148c82;
+  color: white;
+  padding: 4rem 1rem;
+  text-align: center;
+}
+
+.home-hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.home-hero-content p {
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.cta-btn {
+  padding: 1rem 2rem;
+  background-color: #ffcc00;
+  color: #4a148c;
+  text-transform: uppercase;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+.cta-btn:hover {
+  background-color: #6a1b9a;
+  color: white;
+}
+
+/* About Us Section */
+.about-us {
+  padding: 3rem 1rem;
+  background-color: #f8f8f8;
+  text-align: center;
+}
+
+.about-us h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.about-us p {
+  font-size: 1.2rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Programs Section */
+.programs {
+  padding: 3rem 1rem;
+  background-color: #fff;
+}
+
+.programs h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+.programs-list {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.program {
+  background-color: #f8f8f8;
+  padding: 2rem;
+  width: 250px;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.program h3 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.program p {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+/* Contact Section */
+.contact {
+  padding: 3rem 1rem;
+  background-color: #14308c;
+  color: white;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.contact p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.contact .cta-btn {
+  background-color: #ffcc00;
+  color: #ee1674;
+}
+
+.contact .cta-btn:hover {
+  background-color: #9a691b;
+  color: white;
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ========================== 
+   Footer Styles
+========================== */
+.footer {
+  background-color: #4a148c;
+  color: white;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.footer-container {
+  max-width: 1200px;  /* Maximum width of the container */
+  margin: 0 auto;     /* Center align the content */
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Two columns: Left and Right */
+  gap: 2rem; /* Space between columns */
+}
+
+.footer-left {
+  text-align: left;
+}
+
+.footer-right {
+  text-align: left;
+}
+
+.footer h3 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.footer p {
+  font-size: 1.2rem;
+  color: #ffcc00;
+}
+
+/* ==========================
+   Footer Links Section
+========================== */
+.footer-links h4,
+.footer-contact h4,
+.footer-social h4 {
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+}
+
+.footer-links ul,
+.footer-contact ul,
+.footer-social ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li,
+.footer-contact ul li,
+.footer-social ul li {
+  margin: 0.5rem 0;
+}
+
+.footer-links ul li a,
+.footer-contact ul li a,
+.footer-social ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.footer-links ul li a:hover,
+.footer-contact ul li a:hover,
+.footer-social ul li a:hover {
+  color: #ffcc00;
+}
+
+/* ==========================
+   Footer Bottom Section
+========================== */
+.footer-bottom {
+  grid-column: span 2; /* Make the bottom section span both columns */
+  margin-top: 2rem;
+  font-size: 1rem;
+}
+
+/* ==========================
+   Responsive Footer Layout (Mobile View)
+========================== */
+@media (max-width: 768px) {
+  .footer-container {
+    grid-template-columns: 1fr; /* Stack the columns on mobile */
+  }
+
+  .footer-left,
+  .footer-right {
+    text-align: center;
+  }
+
+  .footer-bottom {
+    text-align: center;
+  }
+}
